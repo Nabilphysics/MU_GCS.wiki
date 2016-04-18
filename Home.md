@@ -8,13 +8,15 @@ Our app can display weather parameters such as temperature, relative humidity, r
 ### Why do you think this is the most innovative?
 
 There are many softwares for operating drone like Mission Planner, APM planner, Qground Control Station etc. But these softwares can only show the telemetry data and the position of drone in a map. On the other hand, weather information providing apps and websites can only provide weather information. We think that our app is the most innovative because this app merges both the telemetry data and the weather data in a single interface. Moreover this app can work in both online and offline mode. Since this app uses MAVLINK protocol to communicate with drone for telemetry data, it can be used vastly by drone operators because MAVLINK is an established communication protocol for drones and most of the commercial flight controllers use MAVLINK protocol to maintain universality.
-How is this changing the way we normally operate?
+### How is this changing the way we normally operate?
+
 Most of the small Drones crash in case of unplanned flight.  We cannot get any weather information before drone flight. We can find some weather information from existing apps or website. But, this information are scattered in different sites and not well organized. Moreover these sites don’t provide real time weather information of the actual location (GPS Coordinate based) of the Drone. Our app will show weather parameters and it will take few decisions automatically as well as manual commands to reduce unexpected Drone Crashes in case of weather changes. This option will take a great change into the way we normally operate.
 
 ### **How is this changing the way we normally behave?**
 
 Normally, we fly our Drones whenever we want just knowing current weather condition. We try to understand the condition of the weather observing the visible condition of the surrounding environment. We are not used to depend on Scientific Weather Information. We hope our app will encourage us to depend on Scientific Weather Update Information. By this it will change the way normally we behave.
-How is this different from current technologies?
+### How is this different from current technologies?
+
 Current Drone Controlling apps are only telemetry data dependent.  Our app supports few new and important features as well as traditional features. Our app can show weather information and there is a scope to monitor our drone depending on this weather information. We depend on our portable weather stations data and internet weather information simultaneously. We have a dedicated microcontroller to take data from sensors and send to our software via serial communication. Our app will perform better for this dual data source dependency.
 
 ![Software](https://drive.google.com/file/d/0B5EEynt5iQfreFJpeGlOOVc1cUk/view?usp=sharing)
