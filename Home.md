@@ -21,11 +21,11 @@ Current Drone Controlling apps are only telemetry data dependent.  Our app suppo
 
 ###Screenshots
 
-##Screenshots 1: Weather Data Representation Map of Local Area according to Drone Coordinate
+###Screenshots 1: Weather Data Representation Map of Local Area according to Drone Coordinate
 ![Screenshot 1](https://github.com/Nabilphysics/MU_GCS/blob/gh-pages/13009982_1151022248281728_567129722_o.jpg)
 
 
-##Screenshots 2: Local Terrain of map of five miles radius
+###Screenshots 2: Local Terrain of map of five miles radius
 ![Screenshot 2](https://github.com/Nabilphysics/MU_GCS/blob/gh-pages/13016708_1151022251615061_365980462_o.jpg)
 
 ![Screenshot 3](https://github.com/Nabilphysics/MU_GCS/blob/gh-pages/13035524_1151022261615060_1941611976_o.jpg)
