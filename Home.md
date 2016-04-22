@@ -19,4 +19,8 @@ Normally, we fly our Drones whenever we want just knowing current weather condit
 
 Current Drone Controlling apps are only telemetry data dependent.  Our app supports few new and important features as well as traditional features. Our app can show weather information and there is a scope to monitor our drone depending on this weather information. We depend on our portable weather stations data and internet weather information simultaneously. We have a dedicated microcontroller to take data from sensors and send to our software via serial communication. Our app will perform better for this dual data source dependency.
 
+Screenshots
+![Screenshot 1](https://github.com/Nabilphysics/MU_GCS/blob/gh-pages/13009982_1151022248281728_567129722_o.jpg)
+
+
 ![Software](https://drive.google.com/file/d/0B5EEynt5iQfreFJpeGlOOVc1cUk/view?usp=sharing)
